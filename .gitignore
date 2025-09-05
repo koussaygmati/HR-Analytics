@@ -1,0 +1,41 @@
+# Node / React
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+dist/
+build/
+.cache/
+.eslintcache
+
+# Env & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & runtime
+*.log
+logs/
+tmp/
+coverage/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python (ML)
+__pycache__/
+*.pyc
+.venv/
+.envrc
+
+# Power BI & large binaries -> recommend Git LFS
+*.pbix
+*.pbix.json
+
+# Talend exports (if large)
+etl/output/
+etl/.settings/
