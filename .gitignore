@@ -1,41 +1,15 @@
+# Ignore uploads (images, pdf, excel, etc.)
+uploads/
+
 # Node / React
 node_modules/
-npm-debug.log*
-yarn.lock
-pnpm-lock.yaml
-dist/
 build/
+dist/
 .cache/
-.eslintcache
 
-# Env & secrets
+# Env
 .env
 .env.*
-*.pem
-*.key
 
-# Logs & runtime
+# Logs
 *.log
-logs/
-tmp/
-coverage/
-
-# OS & editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Python (ML)
-__pycache__/
-*.pyc
-.venv/
-.envrc
-
-# Power BI & large binaries -> recommend Git LFS
-*.pbix
-*.pbix.json
-
-# Talend exports (if large)
-etl/output/
-etl/.settings/
